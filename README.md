@@ -1,6 +1,6 @@
 # Claims and Revenue Cycle Analytics
 
-A reproducible portfolio implementation of the existing resume project; every record is fictional. The synthetic generator deliberately constructs 48,900 matchable and 1,100 unmatched payments, so 97.8% is a controlled test result, not a prediction or real healthcare accuracy improvement.
+This project analyzes claims and revenue cycle data. Every record is fictional. The synthetic generator deliberately constructs 48,900 matchable and 1,100 unmatched payments, so 97.8% is a controlled test result, not a prediction or real healthcare accuracy improvement.
 
 ## Fast start (Windows, macOS, Linux)
 1. Open `index.html` in Chrome or Edge. Select payer and month, reset filters, or export a filtered summary. No internet or installation is required for the supplied dashboard.

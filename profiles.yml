@@ -1,0 +1,12 @@
+claims_rcm:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('PGHOST', 'localhost') }}"
+      port: 5432
+      user: portfolio
+      password: "{{ env_var('PGPASSWORD', 'portfolio_local') }}"
+      dbname: portfolio
+      schema: rcm
+      threads: 4

@@ -1,0 +1,577 @@
+month,payer,category,denied
+2025-12,Payer A,Authorization,22
+2025-12,Payer A,Coding,27
+2025-12,Payer A,Duplicate,34
+2025-12,Payer A,Eligibility,27
+2025-12,Payer A,Medical necessity,26
+2025-12,Payer A,Missing information,27
+2025-12,Payer A,Other,27
+2025-12,Payer A,Timely filing,27
+2025-12,Payer B,Authorization,23
+2025-12,Payer B,Coding,18
+2025-12,Payer B,Duplicate,32
+2025-12,Payer B,Eligibility,26
+2025-12,Payer B,Medical necessity,29
+2025-12,Payer B,Missing information,26
+2025-12,Payer B,Other,34
+2025-12,Payer B,Timely filing,27
+2025-12,Payer C,Authorization,25
+2025-12,Payer C,Coding,27
+2025-12,Payer C,Duplicate,17
+2025-12,Payer C,Eligibility,24
+2025-12,Payer C,Medical necessity,14
+2025-12,Payer C,Missing information,21
+2025-12,Payer C,Other,31
+2025-12,Payer C,Timely filing,27
+2025-12,Payer D,Authorization,29
+2025-12,Payer D,Coding,22
+2025-12,Payer D,Duplicate,18
+2025-12,Payer D,Eligibility,25
+2025-12,Payer D,Medical necessity,24
+2025-12,Payer D,Missing information,23
+2025-12,Payer D,Other,39
+2025-12,Payer D,Timely filing,16
+2025-12,Payer E,Authorization,20
+2025-12,Payer E,Coding,24
+2025-12,Payer E,Duplicate,31
+2025-12,Payer E,Eligibility,33
+2025-12,Payer E,Medical necessity,31
+2025-12,Payer E,Missing information,32
+2025-12,Payer E,Other,27
+2025-12,Payer E,Timely filing,17
+2025-12,Payer F,Authorization,24
+2025-12,Payer F,Coding,30
+2025-12,Payer F,Duplicate,29
+2025-12,Payer F,Eligibility,20
+2025-12,Payer F,Medical necessity,22
+2025-12,Payer F,Missing information,29
+2025-12,Payer F,Other,27
+2025-12,Payer F,Timely filing,20
+2026-01,Payer A,Authorization,25
+2026-01,Payer A,Coding,34
+2026-01,Payer A,Duplicate,24
+2026-01,Payer A,Eligibility,25
+2026-01,Payer A,Medical necessity,30
+2026-01,Payer A,Missing information,25
+2026-01,Payer A,Other,21
+2026-01,Payer A,Timely filing,29
+2026-01,Payer B,Authorization,21
+2026-01,Payer B,Coding,24
+2026-01,Payer B,Duplicate,25
+2026-01,Payer B,Eligibility,19
+2026-01,Payer B,Medical necessity,22
+2026-01,Payer B,Missing information,32
+2026-01,Payer B,Other,25
+2026-01,Payer B,Timely filing,29
+2026-01,Payer C,Authorization,35
+2026-01,Payer C,Coding,33
+2026-01,Payer C,Duplicate,20
+2026-01,Payer C,Eligibility,34
+2026-01,Payer C,Medical necessity,24
+2026-01,Payer C,Missing information,29
+2026-01,Payer C,Other,30
+2026-01,Payer C,Timely filing,25
+2026-01,Payer D,Authorization,21
+2026-01,Payer D,Coding,23
+2026-01,Payer D,Duplicate,34
+2026-01,Payer D,Eligibility,17
+2026-01,Payer D,Medical necessity,25
+2026-01,Payer D,Missing information,20
+2026-01,Payer D,Other,26
+2026-01,Payer D,Timely filing,20
+2026-01,Payer E,Authorization,17
+2026-01,Payer E,Coding,26
+2026-01,Payer E,Duplicate,26
+2026-01,Payer E,Eligibility,39
+2026-01,Payer E,Medical necessity,29
+2026-01,Payer E,Missing information,20
+2026-01,Payer E,Other,23
+2026-01,Payer E,Timely filing,22
+2026-01,Payer F,Authorization,27
+2026-01,Payer F,Coding,20
+2026-01,Payer F,Duplicate,31
+2026-01,Payer F,Eligibility,28
+2026-01,Payer F,Medical necessity,26
+2026-01,Payer F,Missing information,31
+2026-01,Payer F,Other,23
+2026-01,Payer F,Timely filing,17
+2026-02,Payer A,Authorization,14
+2026-02,Payer A,Coding,17
+2026-02,Payer A,Duplicate,20
+2026-02,Payer A,Eligibility,33
+2026-02,Payer A,Medical necessity,21
+2026-02,Payer A,Missing information,28
+2026-02,Payer A,Other,16
+2026-02,Payer A,Timely filing,28
+2026-02,Payer B,Authorization,36
+2026-02,Payer B,Coding,11
+2026-02,Payer B,Duplicate,31
+2026-02,Payer B,Eligibility,24
+2026-02,Payer B,Medical necessity,19
+2026-02,Payer B,Missing information,30
+2026-02,Payer B,Other,22
+2026-02,Payer B,Timely filing,20
+2026-02,Payer C,Authorization,23
+2026-02,Payer C,Coding,26
+2026-02,Payer C,Duplicate,21
+2026-02,Payer C,Eligibility,22
+2026-02,Payer C,Medical necessity,16
+2026-02,Payer C,Missing information,20
+2026-02,Payer C,Other,28
+2026-02,Payer C,Timely filing,22
+2026-02,Payer D,Authorization,21
+2026-02,Payer D,Coding,26
+2026-02,Payer D,Duplicate,34
+2026-02,Payer D,Eligibility,27
+2026-02,Payer D,Medical necessity,30
+2026-02,Payer D,Missing information,22
+2026-02,Payer D,Other,18
+2026-02,Payer D,Timely filing,22
+2026-02,Payer E,Authorization,25
+2026-02,Payer E,Coding,20
+2026-02,Payer E,Duplicate,19
+2026-02,Payer E,Eligibility,23
+2026-02,Payer E,Medical necessity,13
+2026-02,Payer E,Missing information,17
+2026-02,Payer E,Other,19
+2026-02,Payer E,Timely filing,25
+2026-02,Payer F,Authorization,24
+2026-02,Payer F,Coding,18
+2026-02,Payer F,Duplicate,31
+2026-02,Payer F,Eligibility,19
+2026-02,Payer F,Medical necessity,22
+2026-02,Payer F,Missing information,22
+2026-02,Payer F,Other,33
+2026-02,Payer F,Timely filing,16
+2026-03,Payer A,Authorization,29
+2026-03,Payer A,Coding,30
+2026-03,Payer A,Duplicate,31
+2026-03,Payer A,Eligibility,17
+2026-03,Payer A,Medical necessity,22
+2026-03,Payer A,Missing information,26
+2026-03,Payer A,Other,40
+2026-03,Payer A,Timely filing,20
+2026-03,Payer B,Authorization,29
+2026-03,Payer B,Coding,29
+2026-03,Payer B,Duplicate,30
+2026-03,Payer B,Eligibility,24
+2026-03,Payer B,Medical necessity,23
+2026-03,Payer B,Missing information,24
+2026-03,Payer B,Other,28
+2026-03,Payer B,Timely filing,18
+2026-03,Payer C,Authorization,22
+2026-03,Payer C,Coding,28
+2026-03,Payer C,Duplicate,29
+2026-03,Payer C,Eligibility,34
+2026-03,Payer C,Medical necessity,19
+2026-03,Payer C,Missing information,27
+2026-03,Payer C,Other,25
+2026-03,Payer C,Timely filing,25
+2026-03,Payer D,Authorization,27
+2026-03,Payer D,Coding,18
+2026-03,Payer D,Duplicate,30
+2026-03,Payer D,Eligibility,38
+2026-03,Payer D,Medical necessity,31
+2026-03,Payer D,Missing information,19
+2026-03,Payer D,Other,29
+2026-03,Payer D,Timely filing,32
+2026-03,Payer E,Authorization,17
+2026-03,Payer E,Coding,20
+2026-03,Payer E,Duplicate,30
+2026-03,Payer E,Eligibility,22
+2026-03,Payer E,Medical necessity,33
+2026-03,Payer E,Missing information,19
+2026-03,Payer E,Other,26
+2026-03,Payer E,Timely filing,27
+2026-03,Payer F,Authorization,31
+2026-03,Payer F,Coding,24
+2026-03,Payer F,Duplicate,25
+2026-03,Payer F,Eligibility,25
+2026-03,Payer F,Medical necessity,27
+2026-03,Payer F,Missing information,19
+2026-03,Payer F,Other,17
+2026-03,Payer F,Timely filing,32
+2026-04,Payer A,Authorization,28
+2026-04,Payer A,Coding,25
+2026-04,Payer A,Duplicate,22
+2026-04,Payer A,Eligibility,16
+2026-04,Payer A,Medical necessity,18
+2026-04,Payer A,Missing information,29
+2026-04,Payer A,Other,18
+2026-04,Payer A,Timely filing,30
+2026-04,Payer B,Authorization,20
+2026-04,Payer B,Coding,24
+2026-04,Payer B,Duplicate,19
+2026-04,Payer B,Eligibility,26
+2026-04,Payer B,Medical necessity,24
+2026-04,Payer B,Missing information,35
+2026-04,Payer B,Other,21
+2026-04,Payer B,Timely filing,29
+2026-04,Payer C,Authorization,21
+2026-04,Payer C,Coding,20
+2026-04,Payer C,Duplicate,30
+2026-04,Payer C,Eligibility,23
+2026-04,Payer C,Medical necessity,26
+2026-04,Payer C,Missing information,28
+2026-04,Payer C,Other,18
+2026-04,Payer C,Timely filing,17
+2026-04,Payer D,Authorization,38
+2026-04,Payer D,Coding,23
+2026-04,Payer D,Duplicate,20
+2026-04,Payer D,Eligibility,29
+2026-04,Payer D,Medical necessity,22
+2026-04,Payer D,Missing information,27
+2026-04,Payer D,Other,22
+2026-04,Payer D,Timely filing,29
+2026-04,Payer E,Authorization,26
+2026-04,Payer E,Coding,22
+2026-04,Payer E,Duplicate,19
+2026-04,Payer E,Eligibility,31
+2026-04,Payer E,Medical necessity,29
+2026-04,Payer E,Missing information,26
+2026-04,Payer E,Other,28
+2026-04,Payer E,Timely filing,24
+2026-04,Payer F,Authorization,25
+2026-04,Payer F,Coding,32
+2026-04,Payer F,Duplicate,27
+2026-04,Payer F,Eligibility,34
+2026-04,Payer F,Medical necessity,20
+2026-04,Payer F,Missing information,24
+2026-04,Payer F,Other,28
+2026-04,Payer F,Timely filing,22
+2026-05,Payer A,Authorization,19
+2026-05,Payer A,Coding,22
+2026-05,Payer A,Duplicate,18
+2026-05,Payer A,Eligibility,25
+2026-05,Payer A,Medical necessity,28
+2026-05,Payer A,Missing information,21
+2026-05,Payer A,Other,21
+2026-05,Payer A,Timely filing,25
+2026-05,Payer B,Authorization,21
+2026-05,Payer B,Coding,31
+2026-05,Payer B,Duplicate,34
+2026-05,Payer B,Eligibility,27
+2026-05,Payer B,Medical necessity,17
+2026-05,Payer B,Missing information,29
+2026-05,Payer B,Other,24
+2026-05,Payer B,Timely filing,22
+2026-05,Payer C,Authorization,23
+2026-05,Payer C,Coding,19
+2026-05,Payer C,Duplicate,24
+2026-05,Payer C,Eligibility,27
+2026-05,Payer C,Medical necessity,32
+2026-05,Payer C,Missing information,27
+2026-05,Payer C,Other,26
+2026-05,Payer C,Timely filing,26
+2026-05,Payer D,Authorization,23
+2026-05,Payer D,Coding,31
+2026-05,Payer D,Duplicate,33
+2026-05,Payer D,Eligibility,24
+2026-05,Payer D,Medical necessity,28
+2026-05,Payer D,Missing information,32
+2026-05,Payer D,Other,27
+2026-05,Payer D,Timely filing,29
+2026-05,Payer E,Authorization,27
+2026-05,Payer E,Coding,30
+2026-05,Payer E,Duplicate,31
+2026-05,Payer E,Eligibility,28
+2026-05,Payer E,Medical necessity,25
+2026-05,Payer E,Missing information,32
+2026-05,Payer E,Other,23
+2026-05,Payer E,Timely filing,28
+2026-05,Payer F,Authorization,23
+2026-05,Payer F,Coding,29
+2026-05,Payer F,Duplicate,25
+2026-05,Payer F,Eligibility,33
+2026-05,Payer F,Medical necessity,23
+2026-05,Payer F,Missing information,22
+2026-05,Payer F,Other,27
+2026-05,Payer F,Timely filing,26
+2026-06,Payer A,Authorization,24
+2026-06,Payer A,Coding,24
+2026-06,Payer A,Duplicate,20
+2026-06,Payer A,Eligibility,21
+2026-06,Payer A,Medical necessity,19
+2026-06,Payer A,Missing information,30
+2026-06,Payer A,Other,17
+2026-06,Payer A,Timely filing,20
+2026-06,Payer B,Authorization,16
+2026-06,Payer B,Coding,31
+2026-06,Payer B,Duplicate,24
+2026-06,Payer B,Eligibility,17
+2026-06,Payer B,Medical necessity,25
+2026-06,Payer B,Missing information,15
+2026-06,Payer B,Other,28
+2026-06,Payer B,Timely filing,30
+2026-06,Payer C,Authorization,20
+2026-06,Payer C,Coding,28
+2026-06,Payer C,Duplicate,18
+2026-06,Payer C,Eligibility,18
+2026-06,Payer C,Medical necessity,29
+2026-06,Payer C,Missing information,20
+2026-06,Payer C,Other,29
+2026-06,Payer C,Timely filing,14
+2026-06,Payer D,Authorization,16
+2026-06,Payer D,Coding,19
+2026-06,Payer D,Duplicate,23
+2026-06,Payer D,Eligibility,27
+2026-06,Payer D,Medical necessity,28
+2026-06,Payer D,Missing information,17
+2026-06,Payer D,Other,23
+2026-06,Payer D,Timely filing,24
+2026-06,Payer E,Authorization,29
+2026-06,Payer E,Coding,20
+2026-06,Payer E,Duplicate,19
+2026-06,Payer E,Eligibility,27
+2026-06,Payer E,Medical necessity,25
+2026-06,Payer E,Missing information,30
+2026-06,Payer E,Other,34
+2026-06,Payer E,Timely filing,24
+2026-06,Payer F,Authorization,27
+2026-06,Payer F,Coding,26
+2026-06,Payer F,Duplicate,28
+2026-06,Payer F,Eligibility,24
+2026-06,Payer F,Medical necessity,25
+2026-06,Payer F,Missing information,21
+2026-06,Payer F,Other,13
+2026-06,Payer F,Timely filing,23
+2026-07,Payer A,Authorization,22
+2026-07,Payer A,Coding,22
+2026-07,Payer A,Duplicate,26
+2026-07,Payer A,Eligibility,37
+2026-07,Payer A,Medical necessity,26
+2026-07,Payer A,Missing information,30
+2026-07,Payer A,Other,24
+2026-07,Payer A,Timely filing,25
+2026-07,Payer B,Authorization,24
+2026-07,Payer B,Coding,19
+2026-07,Payer B,Duplicate,24
+2026-07,Payer B,Eligibility,20
+2026-07,Payer B,Medical necessity,25
+2026-07,Payer B,Missing information,25
+2026-07,Payer B,Other,31
+2026-07,Payer B,Timely filing,28
+2026-07,Payer C,Authorization,22
+2026-07,Payer C,Coding,22
+2026-07,Payer C,Duplicate,28
+2026-07,Payer C,Eligibility,26
+2026-07,Payer C,Medical necessity,25
+2026-07,Payer C,Missing information,22
+2026-07,Payer C,Other,36
+2026-07,Payer C,Timely filing,21
+2026-07,Payer D,Authorization,19
+2026-07,Payer D,Coding,29
+2026-07,Payer D,Duplicate,23
+2026-07,Payer D,Eligibility,17
+2026-07,Payer D,Medical necessity,24
+2026-07,Payer D,Missing information,28
+2026-07,Payer D,Other,27
+2026-07,Payer D,Timely filing,29
+2026-07,Payer E,Authorization,20
+2026-07,Payer E,Coding,20
+2026-07,Payer E,Duplicate,21
+2026-07,Payer E,Eligibility,15
+2026-07,Payer E,Medical necessity,24
+2026-07,Payer E,Missing information,24
+2026-07,Payer E,Other,18
+2026-07,Payer E,Timely filing,15
+2026-07,Payer F,Authorization,23
+2026-07,Payer F,Coding,15
+2026-07,Payer F,Duplicate,34
+2026-07,Payer F,Eligibility,18
+2026-07,Payer F,Medical necessity,22
+2026-07,Payer F,Missing information,28
+2026-07,Payer F,Other,27
+2026-07,Payer F,Timely filing,24
+2026-08,Payer A,Authorization,18
+2026-08,Payer A,Coding,21
+2026-08,Payer A,Duplicate,28
+2026-08,Payer A,Eligibility,23
+2026-08,Payer A,Medical necessity,18
+2026-08,Payer A,Missing information,26
+2026-08,Payer A,Other,28
+2026-08,Payer A,Timely filing,26
+2026-08,Payer B,Authorization,31
+2026-08,Payer B,Coding,28
+2026-08,Payer B,Duplicate,25
+2026-08,Payer B,Eligibility,26
+2026-08,Payer B,Medical necessity,24
+2026-08,Payer B,Missing information,22
+2026-08,Payer B,Other,20
+2026-08,Payer B,Timely filing,24
+2026-08,Payer C,Authorization,29
+2026-08,Payer C,Coding,34
+2026-08,Payer C,Duplicate,28
+2026-08,Payer C,Eligibility,28
+2026-08,Payer C,Medical necessity,26
+2026-08,Payer C,Missing information,26
+2026-08,Payer C,Other,20
+2026-08,Payer C,Timely filing,24
+2026-08,Payer D,Authorization,25
+2026-08,Payer D,Coding,22
+2026-08,Payer D,Duplicate,32
+2026-08,Payer D,Eligibility,32
+2026-08,Payer D,Medical necessity,17
+2026-08,Payer D,Missing information,18
+2026-08,Payer D,Other,32
+2026-08,Payer D,Timely filing,24
+2026-08,Payer E,Authorization,22
+2026-08,Payer E,Coding,24
+2026-08,Payer E,Duplicate,25
+2026-08,Payer E,Eligibility,33
+2026-08,Payer E,Medical necessity,20
+2026-08,Payer E,Missing information,20
+2026-08,Payer E,Other,30
+2026-08,Payer E,Timely filing,21
+2026-08,Payer F,Authorization,15
+2026-08,Payer F,Coding,34
+2026-08,Payer F,Duplicate,22
+2026-08,Payer F,Eligibility,24
+2026-08,Payer F,Medical necessity,33
+2026-08,Payer F,Missing information,19
+2026-08,Payer F,Other,18
+2026-08,Payer F,Timely filing,24
+2026-09,Payer A,Authorization,32
+2026-09,Payer A,Coding,14
+2026-09,Payer A,Duplicate,17
+2026-09,Payer A,Eligibility,23
+2026-09,Payer A,Medical necessity,24
+2026-09,Payer A,Missing information,26
+2026-09,Payer A,Other,16
+2026-09,Payer A,Timely filing,19
+2026-09,Payer B,Authorization,20
+2026-09,Payer B,Coding,29
+2026-09,Payer B,Duplicate,27
+2026-09,Payer B,Eligibility,20
+2026-09,Payer B,Medical necessity,18
+2026-09,Payer B,Missing information,21
+2026-09,Payer B,Other,23
+2026-09,Payer B,Timely filing,25
+2026-09,Payer C,Authorization,26
+2026-09,Payer C,Coding,25
+2026-09,Payer C,Duplicate,19
+2026-09,Payer C,Eligibility,20
+2026-09,Payer C,Medical necessity,18
+2026-09,Payer C,Missing information,19
+2026-09,Payer C,Other,28
+2026-09,Payer C,Timely filing,25
+2026-09,Payer D,Authorization,30
+2026-09,Payer D,Coding,27
+2026-09,Payer D,Duplicate,20
+2026-09,Payer D,Eligibility,22
+2026-09,Payer D,Medical necessity,28
+2026-09,Payer D,Missing information,30
+2026-09,Payer D,Other,34
+2026-09,Payer D,Timely filing,23
+2026-09,Payer E,Authorization,25
+2026-09,Payer E,Coding,18
+2026-09,Payer E,Duplicate,15
+2026-09,Payer E,Eligibility,23
+2026-09,Payer E,Medical necessity,27
+2026-09,Payer E,Missing information,30
+2026-09,Payer E,Other,24
+2026-09,Payer E,Timely filing,12
+2026-09,Payer F,Authorization,24
+2026-09,Payer F,Coding,26
+2026-09,Payer F,Duplicate,27
+2026-09,Payer F,Eligibility,32
+2026-09,Payer F,Medical necessity,18
+2026-09,Payer F,Missing information,18
+2026-09,Payer F,Other,22
+2026-09,Payer F,Timely filing,26
+2026-10,Payer A,Authorization,21
+2026-10,Payer A,Coding,24
+2026-10,Payer A,Duplicate,26
+2026-10,Payer A,Eligibility,26
+2026-10,Payer A,Medical necessity,28
+2026-10,Payer A,Missing information,20
+2026-10,Payer A,Other,27
+2026-10,Payer A,Timely filing,27
+2026-10,Payer B,Authorization,22
+2026-10,Payer B,Coding,25
+2026-10,Payer B,Duplicate,21
+2026-10,Payer B,Eligibility,25
+2026-10,Payer B,Medical necessity,26
+2026-10,Payer B,Missing information,27
+2026-10,Payer B,Other,31
+2026-10,Payer B,Timely filing,28
+2026-10,Payer C,Authorization,24
+2026-10,Payer C,Coding,27
+2026-10,Payer C,Duplicate,24
+2026-10,Payer C,Eligibility,20
+2026-10,Payer C,Medical necessity,23
+2026-10,Payer C,Missing information,30
+2026-10,Payer C,Other,20
+2026-10,Payer C,Timely filing,20
+2026-10,Payer D,Authorization,36
+2026-10,Payer D,Coding,31
+2026-10,Payer D,Duplicate,22
+2026-10,Payer D,Eligibility,25
+2026-10,Payer D,Medical necessity,34
+2026-10,Payer D,Missing information,32
+2026-10,Payer D,Other,33
+2026-10,Payer D,Timely filing,23
+2026-10,Payer E,Authorization,31
+2026-10,Payer E,Coding,25
+2026-10,Payer E,Duplicate,39
+2026-10,Payer E,Eligibility,21
+2026-10,Payer E,Medical necessity,23
+2026-10,Payer E,Missing information,30
+2026-10,Payer E,Other,25
+2026-10,Payer E,Timely filing,24
+2026-10,Payer F,Authorization,20
+2026-10,Payer F,Coding,31
+2026-10,Payer F,Duplicate,31
+2026-10,Payer F,Eligibility,28
+2026-10,Payer F,Medical necessity,12
+2026-10,Payer F,Missing information,33
+2026-10,Payer F,Other,23
+2026-10,Payer F,Timely filing,22
+2026-11,Payer A,Authorization,20
+2026-11,Payer A,Coding,21
+2026-11,Payer A,Duplicate,17
+2026-11,Payer A,Eligibility,22
+2026-11,Payer A,Medical necessity,18
+2026-11,Payer A,Missing information,28
+2026-11,Payer A,Other,15
+2026-11,Payer A,Timely filing,19
+2026-11,Payer B,Authorization,26
+2026-11,Payer B,Coding,15
+2026-11,Payer B,Duplicate,21
+2026-11,Payer B,Eligibility,24
+2026-11,Payer B,Medical necessity,25
+2026-11,Payer B,Missing information,22
+2026-11,Payer B,Other,21
+2026-11,Payer B,Timely filing,16
+2026-11,Payer C,Authorization,27
+2026-11,Payer C,Coding,24
+2026-11,Payer C,Duplicate,21
+2026-11,Payer C,Eligibility,13
+2026-11,Payer C,Medical necessity,27
+2026-11,Payer C,Missing information,17
+2026-11,Payer C,Other,24
+2026-11,Payer C,Timely filing,31
+2026-11,Payer D,Authorization,29
+2026-11,Payer D,Coding,24
+2026-11,Payer D,Duplicate,25
+2026-11,Payer D,Eligibility,23
+2026-11,Payer D,Medical necessity,27
+2026-11,Payer D,Missing information,18
+2026-11,Payer D,Other,33
+2026-11,Payer D,Timely filing,25
+2026-11,Payer E,Authorization,25
+2026-11,Payer E,Coding,19
+2026-11,Payer E,Duplicate,22
+2026-11,Payer E,Eligibility,25
+2026-11,Payer E,Medical necessity,20
+2026-11,Payer E,Missing information,21
+2026-11,Payer E,Other,22
+2026-11,Payer E,Timely filing,26
+2026-11,Payer F,Authorization,19
+2026-11,Payer F,Coding,24
+2026-11,Payer F,Duplicate,33
+2026-11,Payer F,Eligibility,22
+2026-11,Payer F,Medical necessity,31
+2026-11,Payer F,Missing information,21
+2026-11,Payer F,Other,27
+2026-11,Payer F,Timely filing,16

@@ -1,0 +1,13 @@
+name: claims_rcm
+version: '1.0.0'
+config-version: 2
+profile: claims_rcm
+model-paths: [models]
+seed-paths: [seeds]
+test-paths: [tests]
+models:
+  claims_rcm:
+    +materialized: view
+seeds:
+  claims_rcm:
+    +quote_columns: false
